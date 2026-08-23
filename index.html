@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Adarsh Kumar is a backend and platform engineer specializing in cloud control planes, distributed systems, and event-driven resource lifecycle automation.">
-  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Adarsh Kumar is a backend and platform engineer specializing in enterprise cloud control planes, distributed-state correctness, and failure-safe resource lifecycle engineering.">
+  <meta name="theme-color" content="#0b2436">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Adarsh Kumar — Backend / Platform Engineer">
-  <meta property="og:description" content="Backend and platform engineer building enterprise cloud control-plane capabilities with TypeScript, NestJS, Node.js, Kafka, and MongoDB.">
+  <meta property="og:title" content="Adarsh Kumar — Backend &amp; Platform Engineer">
+  <meta property="og:description" content="Backend and platform engineer building policy-governed cloud control planes with failure-safe distributed lifecycles.">
   <meta property="og:url" content="https://adarshkumar167.github.io/resume/">
   <link rel="canonical" href="https://adarshkumar167.github.io/resume/">
   <link rel="stylesheet" href="styles.css">
-  <title>Adarsh Kumar — Backend / Platform Engineer</title>
+  <title>Adarsh Kumar — Backend &amp; Platform Engineer</title>
 </head>
 <body>
   <a class="skip-link" href="#resume">Skip to résumé</a>
@@ -27,8 +27,14 @@
 
     <main id="resume" class="resume">
       <header class="hero">
-        <p class="eyebrow">Backend / Platform Engineer</p>
-        <h1>Adarsh Kumar</h1>
+        <div class="identity-row">
+          <div>
+            <h1>Adarsh Kumar</h1>
+            <p class="role-line">Backend &amp; Platform Engineer</p>
+          </div>
+          <p class="domain-line">Cloud Control Planes <span>·</span> Distributed Systems</p>
+        </div>
+
         <ul class="contact-list" aria-label="Contact information">
           <li>Bengaluru, Karnataka</li>
           <li><a href="tel:+917483636782">+91 74836 36782</a></li>
@@ -36,151 +42,147 @@
           <li><a href="https://www.linkedin.com/in/adarsh-kumar-99175a200" target="_blank" rel="noreferrer">LinkedIn</a></li>
           <li><a href="https://github.com/Adarshkumar167" target="_blank" rel="noreferrer">GitHub</a></li>
         </ul>
+
         <p class="summary">
-          Backend/platform engineer with 2+ years of full-time software engineering experience building enterprise cloud control-plane capabilities across virtual-machine provisioning, quota and capacity policy, event-driven resource lifecycle, auditability, and reliability. Primary stack: TypeScript, NestJS, Node.js, MongoDB, PostgreSQL, Kafka, and RabbitMQ, with additional Java microservice contributions.
+          Backend/platform engineer building enterprise cloud control planes that keep policy and state correct across long-running, failure-prone infrastructure workflows—from quota reservation and capacity placement through provisioning, retries, failure compensation, and audit trails. 2+ years of full-time software engineering experience; primary production stack is TypeScript, NestJS, Node.js, MongoDB, PostgreSQL, Kafka, and RabbitMQ.
         </p>
+
+        <div class="proof-grid" aria-label="Core engineering focus">
+          <div class="proof-item">
+            <p class="proof-label">Policy correctness</p>
+            <p>Quota reservation · release on failure · capacity placement</p>
+          </div>
+          <div class="proof-item">
+            <p class="proof-label">State correctness</p>
+            <p>Idempotency · reconciliation · explicit final states</p>
+          </div>
+          <div class="proof-item">
+            <p class="proof-label">Safe evolution</p>
+            <p>Audit identity · legacy fallbacks · staged migration</p>
+          </div>
+        </div>
       </header>
 
-      <section aria-labelledby="skills-heading">
+      <section class="experience" aria-labelledby="experience-heading">
         <div class="section-heading">
-          <p class="section-number">01</p>
-          <h2 id="skills-heading">Technical Skills</h2>
-        </div>
-        <dl class="skills-grid">
-          <div>
-            <dt>Languages</dt>
-            <dd>TypeScript, JavaScript, SQL, Java, C++ (DSA/interview programming)</dd>
-          </div>
-          <div>
-            <dt>Backend &amp; APIs</dt>
-            <dd>Node.js, NestJS, REST, GraphQL, microservices, Express.js</dd>
-          </div>
-          <div>
-            <dt>Data &amp; Messaging</dt>
-            <dd>MongoDB, PostgreSQL, Redis, Kafka, RabbitMQ</dd>
-          </div>
-          <div>
-            <dt>Testing &amp; Delivery</dt>
-            <dd>Jest, Git, GitLab CI, Docker, n8n, Splunk</dd>
-          </div>
-          <div>
-            <dt>Additional</dt>
-            <dd>Python (data science/ML coursework), React, MUI, Flutter, Dart, Firebase</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section aria-labelledby="experience-heading">
-        <div class="section-heading">
-          <p class="section-number">02</p>
+          <p>01</p>
           <h2 id="experience-heading">Experience</h2>
         </div>
 
-        <article class="role role--primary">
-          <div class="role__heading">
+        <article class="primary-role">
+          <div class="role-heading">
             <div>
-              <h3>Specialist Programmer</h3>
-              <p class="role__company">Infosys · Enterprise cloud platform</p>
+              <h3>Infosys</h3>
+              <p class="role-title">Specialist Programmer · Enterprise Cloud Platform</p>
             </div>
-            <p class="role__date">Aug 2024 – Present</p>
+            <p class="role-date">Aug 2024 – Present · Bengaluru</p>
           </div>
-          <p class="technology-line">TypeScript · NestJS · Node.js · Java · React · GraphQL · MongoDB · PostgreSQL · Kafka · RabbitMQ · n8n · Jest</p>
+          <p class="technology-line">TypeScript · Node.js · NestJS · REST · GraphQL · MongoDB · PostgreSQL · Kafka · RabbitMQ · React · Java microservices</p>
           <ul class="impact-list">
-            <li>Designed quota and capacity guardrails across 5 application layers—frontend, API, data, messaging, and workflow—covering request/approval flows, 3 resource dimensions (CPU, memory, storage), consumption aggregation, multi-location allocation, and capacity-aware placement.</li>
-            <li>Hardened Linux and Windows VM provisioning across 2 OS families and 10 validation domains: hostname, compute, OS layout, network, disk, mount path, swap, password, template, and request; resolved high-severity stuck, late-failure, and incorrect-status scenarios.</li>
-            <li>Engineered 4 event-driven lifecycle paths—registration, deletion, status synchronization, and partial-failure recovery—using REST APIs, Kafka, RabbitMQ, and workflow orchestration.</li>
-            <li>Led a 9-component auditability initiative that persisted normalized, human-readable actor identity alongside existing identifiers across REST, webhook, approval, and messaging flows without runtime directory dependencies.</li>
-            <li>Standardized application metadata across 3 execution surfaces—frontend, backend, and automated workflows—while preserving compatibility with historical resources.</li>
-            <li>Delivered 6 analytics capabilities—search, utilization statistics, structured/downloadable exports, request dashboards, drill-downs, and time-to-final-status analysis—and corrected filtering, pagination, and cross-view count inconsistencies.</li>
+            <li><strong>Protected quota integrity.</strong> Designed CPU, memory, and storage controls across request and approval flows—aggregating consumption, reserving in-flight demand, releasing reservations after failed provisioning, and feeding capacity-aware, multi-location placement to prevent over-allocation and leaked reservations.</li>
+            <li><strong>Reconciled distributed state.</strong> Built event-driven registration, deletion, and status synchronization across REST APIs, Kafka, RabbitMQ, and workflow orchestration; reconciled inventory and infrastructure records, released quota, and propagated explicit final states after partial failures.</li>
+            <li><strong>Made asynchronous retries safe.</strong> Implemented idempotent managed-service creation under repeated webhook delivery, blocking duplicate resources and validating identifiers and lifecycle transitions before persistence.</li>
+            <li><strong>Moved failure detection left.</strong> Hardened Linux and Windows provisioning across compute, OS layout, networking, storage, templates, and credentials; automated IP/DNS lifecycle cleanup and resolved high-severity paths that became stuck, failed late, or finalized incorrectly.</li>
+            <li><strong>Made audit data self-contained.</strong> Led a nine-component initiative capturing normalized actor identity at write time across REST, webhook, approval, and messaging flows—retaining existing identifiers without adding runtime directory lookups.</li>
+            <li><strong>Evolved contracts without breaking history.</strong> Migrated application metadata across frontend, backend, and workflow paths using standardized keys with legacy fallback reads, preserving historical resources during staged adoption.</li>
           </ul>
         </article>
-
-        <div class="compact-roles">
-          <article class="role">
-            <div class="role__heading">
-              <div>
-                <h3>Engineering Intern</h3>
-                <p class="role__company">Rupeek</p>
-              </div>
-              <p class="role__date">Jul 2024</p>
-            </div>
-            <p>Developed a Flutter Transaction Summary experience for presenting credit-card utilization data.</p>
-          </article>
-
-          <article class="role">
-            <div class="role__heading">
-              <div>
-                <h3>Software Developer Intern</h3>
-                <p class="role__company">Cumulations Technologies</p>
-              </div>
-              <p class="role__date">Jan 2024 – Jun 2024</p>
-            </div>
-            <p>Implemented features across 5+ Flutter projects spanning 3 domains—health monitoring, PDF tooling, and offline navigation—using Dart, BLoC, Provider, Firebase, and Node.js.</p>
-          </article>
-
-          <article class="role">
-            <div class="role__heading">
-              <div>
-                <h3>Android Developer Intern</h3>
-                <p class="role__company">Aadi Foundation</p>
-              </div>
-              <p class="role__date">May 2023 – Aug 2023</p>
-            </div>
-            <p>Created a Flutter quiz application during a 3-month Android development internship.</p>
-          </article>
-        </div>
       </section>
 
-      <section aria-labelledby="projects-heading">
-        <div class="section-heading">
-          <p class="section-number">03</p>
-          <h2 id="projects-heading">Selected Projects</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <h3>Discussify</h3>
-            <p class="project-card__subtitle">Real-Time Community Platform</p>
-            <p>Implemented 3 core interaction flows—posts, messaging, and notifications—using 2 real-time delivery mechanisms, Socket.IO and GraphQL subscriptions, with Redis caching.</p>
-            <p class="technology-line">React · Node.js · Express.js · MongoDB · Redis · Socket.IO · GraphQL</p>
-          </article>
-          <article class="project-card">
-            <h3>Foodly</h3>
-            <p class="project-card__subtitle">Food-Delivery Backend</p>
-            <p>Designed REST APIs for 3 backend capabilities—JWT authentication, Firebase Admin push notifications, and user management.</p>
-            <p class="technology-line">Node.js · Express.js · MongoDB · Firebase · JWT</p>
-          </article>
-        </div>
-      </section>
+      <div class="support-grid">
+        <div class="support-column">
+          <section aria-labelledby="practice-heading">
+            <div class="section-heading">
+              <p>02</p>
+              <h2 id="practice-heading">Engineering Practice</h2>
+            </div>
+            <div class="practice-block">
+              <p><strong>Quality.</strong> Embedded unit and integration-focused validation across DTO, controller, service, repository, component, webhook, and messaging boundaries, covering malformed input, missing state, asynchronous failures, and backward compatibility.</p>
+              <p><strong>Leverage &amp; mentorship.</strong> Applied reusable steering rules, MCP integrations, and specialized review agents for cross-repository analysis, implementation planning, semantic review, and targeted validation; guided peers on edge cases, failure paths, and test expectations.</p>
+            </div>
+          </section>
 
-      <div class="closing-grid">
-        <section aria-labelledby="education-heading">
-          <div class="section-heading">
-            <p class="section-number">04</p>
-            <h2 id="education-heading">Education</h2>
-          </div>
-          <article class="detail-card">
-            <h3>IIITDM Jabalpur</h3>
-            <p>B.Tech, Computer Science and Engineering</p>
-            <p class="detail-card__meta">Jul 2020 – Jun 2024 · CGPA: 7.93/10</p>
-          </article>
-        </section>
+          <section aria-labelledby="earlier-heading">
+            <div class="section-heading section-heading--compact">
+              <p>03</p>
+              <h2 id="earlier-heading">Earlier Experience</h2>
+            </div>
+            <div class="earlier-roles">
+              <article>
+                <p><strong>Rupeek</strong> · Engineering Intern <span>Jul 2024</span></p>
+                <p>Built a Flutter transaction-summary interface for credit-card utilization.</p>
+              </article>
+              <article>
+                <p><strong>Cumulations Technologies</strong> · Software Developer Intern <span>Jan 2024 – Jun 2024</span></p>
+                <p>Shipped features across 5+ Flutter projects spanning health monitoring, PDF tooling, and offline navigation.</p>
+              </article>
+              <article>
+                <p><strong>Aadi Foundation</strong> · Android Developer Intern <span>May 2023 – Aug 2023</span></p>
+                <p>Built a Flutter quiz application.</p>
+              </article>
+            </div>
+          </section>
+        </div>
 
-        <section aria-labelledby="certifications-heading">
-          <div class="section-heading">
-            <p class="section-number">05</p>
-            <h2 id="certifications-heading">Certifications</h2>
-          </div>
-          <ul class="certification-list">
-            <li><strong>Anthropic:</strong> Claude Certified Architect — Foundations <span>Jul 2026</span></li>
-            <li><strong>Google:</strong> Certified Partner Specialist — Gemini Enterprise Agent Development; Gemini Enterprise Deployment <span>Jul 2026</span></li>
-            <li><strong>Microsoft:</strong> Azure AI Engineer Associate <span>Apr 2025</span></li>
-          </ul>
-        </section>
+        <div class="support-column support-column--secondary">
+          <section aria-labelledby="skills-heading">
+            <div class="section-heading">
+              <p>04</p>
+              <h2 id="skills-heading">Technical Toolkit</h2>
+            </div>
+            <dl class="toolkit-list">
+              <div>
+                <dt>Core</dt>
+                <dd>TypeScript, JavaScript, Node.js, NestJS, SQL, Java</dd>
+              </div>
+              <div>
+                <dt>Systems</dt>
+                <dd>REST, GraphQL, microservices, event-driven architecture, idempotency, distributed systems, workflow orchestration</dd>
+              </div>
+              <div>
+                <dt>Data &amp; messaging</dt>
+                <dd>MongoDB, PostgreSQL, Redis, Kafka, RabbitMQ</dd>
+              </div>
+              <div>
+                <dt>Quality &amp; delivery</dt>
+                <dd>Jest, Git, GitLab CI/CD, Docker, n8n, Splunk, Jira</dd>
+              </div>
+              <div>
+                <dt>Additional</dt>
+                <dd>React; C++ (DSA/interview programming); Python (data science/ML coursework); Flutter</dd>
+              </div>
+            </dl>
+          </section>
+
+          <section aria-labelledby="education-heading">
+            <div class="section-heading section-heading--compact">
+              <p>05</p>
+              <h2 id="education-heading">Education</h2>
+            </div>
+            <div class="education-block">
+              <p><strong>IIITDM Jabalpur</strong></p>
+              <p>B.Tech, Computer Science and Engineering</p>
+              <p>Jul 2020 – Jun 2024 · CGPA: 7.93/10</p>
+            </div>
+          </section>
+
+          <section aria-labelledby="credentials-heading">
+            <div class="section-heading section-heading--compact">
+              <p>06</p>
+              <h2 id="credentials-heading">Credentials</h2>
+            </div>
+            <ul class="credential-list">
+              <li><strong>Anthropic</strong> · Claude Certified Architect — Foundations <span>Jul 2026</span></li>
+              <li><strong>Google</strong> · Certified Partner Specialist — Gemini Enterprise Agent Development; Gemini Enterprise Deployment <span>Jul 2026</span></li>
+              <li><strong>Microsoft</strong> · Azure AI Engineer Associate <span>Apr 2025</span></li>
+            </ul>
+          </section>
+        </div>
       </div>
     </main>
 
     <footer class="site-footer">
-      <p>Accessible, print-ready résumé.</p>
+      <p>Evidence-backed, public-safe résumé.</p>
       <a href="#resume">Back to top</a>
     </footer>
   </div>
